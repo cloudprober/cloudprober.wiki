@@ -1,3 +1,5 @@
+See https://cloudprober.org/how-to/additional-labels/ for reference.
+
 Currently following probes don't fully support additional labels:
 
 __GRPC, EXTERNAL, UDP, UDPLISTENER__
