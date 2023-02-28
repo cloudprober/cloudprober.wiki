@@ -2,7 +2,7 @@ To provide stability, but to given an option to test the newest changes at the s
 
 | Tag | Built from|
 |---------- |---------------|
-| `master`  | HEAD of the master branch, re-pushed after every commit to the master branch. |
+| `main` or `master`  | HEAD of the master branch, re-pushed after every commit to the master branch. |
 | `latest`  | Latest tagged release, re-pushed only after a new release. |
 | `v<version>, e.g. v0.11.1` | Points to a specific release. |
 
